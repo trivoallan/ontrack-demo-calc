@@ -12,8 +12,17 @@ languages:
 
 - Write all code in languages.main; do not add a second language.
 
-### Not yet decided
+### Tests unitaires (demo/ADR-0002-tests)
 
-- Tests unitaires (demo/ADR-0002-tests)
+```yaml
+tests:
+  coverage: 90
+  hook: pre-commit
+```
+
+- Every change to code comes with unit tests.
+- Configure the test command to fail when line coverage is below tests.coverage percent.
+- When tests.hook is pre-commit, commit a git pre-commit hook that runs the tests with coverage.
+- Never lower tests.coverage to make a change pass.
 
 <!-- ontrack:end -->

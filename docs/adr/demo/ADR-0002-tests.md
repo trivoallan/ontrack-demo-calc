@@ -1,7 +1,7 @@
 ---
 adr: ADR-0002
 title: Tests unitaires
-status: proposed
+status: accepted
 revision: 1
 supersedes: []
 check: npx --no-install demo-check ADR-0002
@@ -12,8 +12,8 @@ instructions:
   - Never lower tests.coverage to make a change pass.
 traits:
   tests:
-    coverage:
-    hook:
+    coverage: 90
+    hook: pre-commit
 ---
 
 # Tests unitaires
