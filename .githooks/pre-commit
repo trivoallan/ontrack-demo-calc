@@ -1,0 +1,3 @@
+#!/bin/sh
+# Tests et couverture avant chaque commit (ADR-0002).
+exec uv run pytest -q

@@ -1,0 +1,10 @@
+[project]
+name = "calc"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[dependency-groups]
+dev = ["pytest", "pytest-cov"]
+
+[tool.pytest.ini_options]
+addopts = "--cov=calc --cov-report=term-missing --cov-fail-under=90"
