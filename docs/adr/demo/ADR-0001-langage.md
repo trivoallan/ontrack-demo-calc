@@ -1,14 +1,14 @@
 ---
 adr: ADR-0001
 title: Langage de programmation
-status: proposed
+status: accepted
 revision: 1
 supersedes: []
 instructions:
   - Write all code in languages.main; do not add a second language.
 traits:
   languages:
-    main:
+    main: python
 ---
 
 # Langage de programmation
@@ -26,3 +26,7 @@ qu'elle sait maintenir. Valeurs possibles : `typescript` ou `python`.
 ## Consequences
 
 Tout le code du dépôt est écrit dans un seul langage.
+
+## Décision prise
+
+`languages.main: python`. La track ne recommande aucun langage, et au moment de cette décision le dépôt ne contenait aucun code à observer : la valeur est le choix de l'équipe.
