@@ -25,8 +25,16 @@ tests:
 - When tests.hook is pre-commit, commit a git pre-commit hook that runs the tests with coverage.
 - Never lower tests.coverage to make a change pass.
 
-### Not yet decided
+### Forge et intégration continue (demo/ADR-0003-forge)
 
-- Forge et intégration continue (demo/ADR-0003-forge)
+```yaml
+forge:
+  host: github
+  visibility: public
+  ci: github-actions
+```
+
+- Create the remote repository on forge.host, with forge.visibility, only when the user asks for it.
+- The CI workflow runs on every pull request and every push to main; it installs the dependencies, runs the tests with coverage as a step of its own, then runs `npx ontrack check`.
 
 <!-- ontrack:end -->
