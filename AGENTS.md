@@ -25,4 +25,8 @@ tests:
 - When tests.hook is pre-commit, commit a git pre-commit hook that runs the tests with coverage.
 - Never lower tests.coverage to make a change pass.
 
+### Not yet decided
+
+- Forge et intégration continue (demo/ADR-0003-forge)
+
 <!-- ontrack:end -->

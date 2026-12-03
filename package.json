@@ -11,6 +11,6 @@
   "type": "commonjs",
   "devDependencies": {
     "@trivoallan/ontrack": "^0.9.0",
-    "demo": "file:vendor/ontrack-demo-0.2.0.tgz"
+    "demo": "file:vendor/ontrack-demo-0.3.0.tgz"
   }
 }
