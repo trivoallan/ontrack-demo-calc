@@ -12,4 +12,8 @@ languages:
 
 - Write all code in languages.main; do not add a second language.
 
+### Not yet decided
+
+- Tests unitaires (demo/ADR-0002-tests)
+
 <!-- ontrack:end -->
